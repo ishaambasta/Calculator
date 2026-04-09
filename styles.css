@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #121212; /* Deep dark background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculator {
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    width: 340px;
+}
+
+/* The Display Screen */
+#display {
+    background: rgba(255, 255, 255, 0.05); /* Very subtle box */
+    border-radius: 10px;
+    margin-top: 20px;
+    border-bottom: 2px solid rgba(0, 212, 255, 0.2); /* Neon underline */
+}
+
+/* Button Layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.btn {
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    border: none;
+    background: #2c2c2c;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Hover effect */
+.btn:hover {
+    background: #3d3d3d;
+    transform: translateY(-2px);
+}
+
+/* Operator Buttons (AC, DEL, /, *, etc.) */
+.operator {
+    color: #00d4ff; /* Neon Blue */
+    background: #252a30;
+}
+
+/* The Equals Button */
+.equal {
+    grid-column: span 2; /* Makes it wider */
+    width: 135px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #00d4ff, #0055ff);
+    color: white;
+    font-weight: bold;
+}
+
+.equal:hover {
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
+}
+
+/* Delete button special color */
+.btn[onclick="deleteLast()"] {
+    color: #ff5e5e;
+}
